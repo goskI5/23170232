@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.keras
+dataset/
+08 CNN/08-CNN-clasificacion-rostros/dataset/
